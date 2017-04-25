@@ -16,3 +16,4 @@ Useful links I once bookmarked:
 * http://rnduja.github.io/2016/03/25/a_first_look_to_akka_stream/
 * https://www.consul.io/docs/internals/consensus.html
 * https://bitbucket.org/ramonza/nashorn-backport
+* https://github.com/fusesource/hawtdispatch
